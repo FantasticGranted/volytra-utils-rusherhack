@@ -1,0 +1,21 @@
+Volytra Utils for RusherHack
+Copyright (C) 2026 FantasticGranted
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later version.
+
+Derived from:
+- Volytra Utils by FantasticGranted (https://github.com/FantasticGranted/Volytra-Utils),
+  released by its author under the MIT License (Copyright (c) 2026 FantasticGranted).
+- quiettee-utils by Quiettee / FragmentZero6b6t (https://github.com/FragmentZero6b6t/quiettee-utils),
+  GNU General Public License v3.0. Mace Smash, Lance and Elytra Follow originate here.
+- VolytraFly-Addon by Volizray (https://github.com/Volizray/VolytraFly-Addon), CC0 1.0 Universal.
+  Acceleration flight curve.
+- vortex-addon by FantasticGranted (https://github.com/FantasticGranted/vortex-addon), no license file.
+- Meteor Client by Meteor Development (https://github.com/MeteorDevelopment/meteor-client),
+  GNU General Public License v3.0. Behaviour of Rotations, InvUtils, BlockUtils, TargetUtils,
+  PlayerUtils, DamageUtils and Meteor's event hooks is reimplemented in the compat/ and mixin/ packages.
+
+The RusherHack plugin template (RusherDevelopment/example-plugin) is
+Copyright (c) 2023 Rusher Development LLC, all rights reserved; it is used as the build scaffold.

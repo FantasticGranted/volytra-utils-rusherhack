@@ -1,0 +1,6 @@
+.gradle/
+build/
+_ref/
+tests/out/
+tests/src/
+tests/osrc/

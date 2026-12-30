@@ -1,0 +1,12 @@
+{
+  "Plugin-Class": "com.volytrautils.rusher.VolytraUtilsPlugin",
+  "Name": "${project.plugin_name}",
+  "Version": "${project.plugin_version}",
+  "Description": "RusherHack port of Volytra Utils",
+  "Minecraft-Versions": [
+    "${project.minecraft_version}"
+  ],
+  "Mixin-Configs": [
+    "mixins.volytra-utils-rusherhack.json"
+  ]
+}
